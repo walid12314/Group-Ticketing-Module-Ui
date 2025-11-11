@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: Roboto_Condensed-Regular;
+    src: url('./assets/Fonts/Roboto_Condensed-Regular.ttf')
+}
+
+@font-face {
+    font-family: lato-light;
+    src: url('./assets//Fonts/lato-light.ttf')
+}
+
+@font-face {
+    font-family: lato-medium;
+    src: url('./assets//Fonts/lato-medium.ttf')
+}
+
+@theme {
+    --font-Roboto: Roboto_Condensed-Regular, "sans-serif";
+    --font-latol: lato-light, "sans-serif";
+    --font-latoM: lato-medium, "sans-serif";
+}
